@@ -14,7 +14,7 @@
 
 **1. Clone the repository:**
 ```shell
-git clone https://github.com/sinnedpenguin/angular-springboot-ecommerce
+git clone https://github.com/dhruvpatel1403/purchase_Ecommerce_webapp.git
 ```
 
 ### Angular Frontend
