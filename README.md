@@ -58,3 +58,32 @@ spring:
 stripe:
   secret-key: YOUR_STRIPE_SECRET_KEY
 ```
+
+---
+
+## 🔐 Security
+
+- JWT-based authentication with **Spring Security**  
+- Role-based access control (**User, Admin**)  
+- Environment-based secret management to avoid exposing sensitive keys  
+- Protection against common vulnerabilities (**SQL injection, CSRF, XSS**)  
+
+---
+
+## 🧪 Testing
+
+- **JUnit** for backend unit testing  
+- **Jasmine/Karma** for Angular frontend testing  
+- **Postman / REST Assured** for API validation  
+- Stripe test environment with official [test cards](https://stripe.com/docs/testing)  
+
+---
+
+## 📈 Future Enhancements
+
+- Product categories and advanced filtering  
+- Order history with invoice generation  
+- Enhanced UI/UX with **Angular Material**  
+- Docker support for containerized deployment  
+- Continuous integration pipeline for automated builds and tests  
+
